@@ -6,6 +6,9 @@
 # example usage: ./scripts/decrypt.py --input ./app/src/test/resources/com/beemdevelopment/aegis/importers/aegis_encrypted.json
 # password: test
 
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import base64
 import getpass

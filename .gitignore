@@ -41,3 +41,5 @@ captures/
 *.jks
 crowdin.properties
 .crowdin/config.yml
+config.bat
+node_modules
